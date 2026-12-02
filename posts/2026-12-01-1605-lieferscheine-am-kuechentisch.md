@@ -1,9 +1,9 @@
 ---
 id: 2026-12-01-1605-lieferscheine-am-kuechentisch
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-01T16:05:05+01:00
+publish_at: 2026-12-02T16:05:05+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
