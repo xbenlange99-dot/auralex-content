@@ -1,9 +1,9 @@
 ---
 id: 2026-12-01-1715-notdienst-nur-im-chat
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-01T17:15:57+01:00
+publish_at: 2026-12-08T17:15:57+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
