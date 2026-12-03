@@ -1,9 +1,9 @@
 ---
 id: 2026-12-02-1113-nachkauf-bon-in-der-waesche
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-02T11:13:16+01:00
+publish_at: 2026-12-09T11:13:16+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
