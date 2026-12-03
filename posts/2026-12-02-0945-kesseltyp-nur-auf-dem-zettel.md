@@ -1,9 +1,9 @@
 ---
 id: 2026-12-02-0945-kesseltyp-nur-auf-dem-zettel
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-02T09:45:10+01:00
+publish_at: 2026-12-03T09:45:10+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
