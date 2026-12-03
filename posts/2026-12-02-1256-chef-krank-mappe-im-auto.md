@@ -1,9 +1,9 @@
 ---
 id: 2026-12-02-1256-chef-krank-mappe-im-auto
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-02T12:56:56+01:00
+publish_at: 2026-12-03T12:56:56+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
