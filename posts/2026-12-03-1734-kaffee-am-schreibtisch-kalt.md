@@ -1,9 +1,9 @@
 ---
 id: 2026-12-03-1734-kaffee-am-schreibtisch-kalt
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-03T17:34:28+01:00
+publish_at: 2026-12-04T17:34:28+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
