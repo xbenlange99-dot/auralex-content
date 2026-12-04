@@ -1,9 +1,9 @@
 ---
 id: 2026-12-03-1418-lieferschein-im-bauschutt
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-03T14:18:44+01:00
+publish_at: 2026-12-04T14:18:44+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
