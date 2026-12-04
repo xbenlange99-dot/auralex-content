@@ -1,9 +1,9 @@
 ---
 id: 2026-12-03-1612-drei-kleinigkeiten-nur-im-kopf
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-03T16:12:33+01:00
+publish_at: 2026-12-04T16:12:33+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
