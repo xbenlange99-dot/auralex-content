@@ -1,9 +1,9 @@
 ---
 id: 2026-11-23-1612-aufmass-faehrt-mit
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-11-23T16:12:05+01:00
+publish_at: 2026-12-07T16:12:05+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
