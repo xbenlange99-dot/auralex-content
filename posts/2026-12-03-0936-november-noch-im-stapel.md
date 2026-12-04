@@ -1,9 +1,9 @@
 ---
 id: 2026-12-03-0936-november-noch-im-stapel
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-12-03T09:36:03+01:00
+publish_at: 2026-12-04T09:36:03+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
