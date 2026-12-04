@@ -1,9 +1,9 @@
 ---
 id: 2026-11-23-1728-mass-am-telefon
-status: ready
+status: scheduled
 format: video
 channels: [facebook, instagram]
-publish_at: 2026-11-23T17:28:26+01:00
+publish_at: 2026-12-07T17:28:26+01:00
 cover: cover.jpg
 assets:
   - reel-01.mp4
