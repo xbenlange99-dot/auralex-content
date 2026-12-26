@@ -9,7 +9,7 @@ assets:
   - reel-01.mp4
 ---
 
-Inventur zwischen den Jahren. Im Regal steht ein Karton, bestellt im Mai, bezahlt im Juni. Auf dem Lieferschein ist das Feld für den Auftrag leer.
+Inventur zwischen den Jahren. Im Regal steht ein Karton, bestellt im Mai, längst bezahlt. Auf dem Lieferschein ist das Feld für den Auftrag leer.
 
 Für wen war der eigentlich? Und wie viele davon stehen bei Ihnen im Lager?
 
